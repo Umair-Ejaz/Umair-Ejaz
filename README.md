@@ -15,7 +15,7 @@ I focus on writing clean, maintainable code, developing RESTful APIs, and creati
 
 ---
 
-## 🌐 Connect With Me..
+## 🌐 Connect With Me...
 
 <p align="left">
 <a href="https://github.com/umair-ejaz" target="_blank">
